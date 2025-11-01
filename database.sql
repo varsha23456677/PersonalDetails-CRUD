@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS PersonalDetailsDB;
+USE PersonalDetailsDB;
+
+CREATE TABLE Persons (
+    Id INT AUTO_INCREMENT PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    Address TEXT NOT NULL,
+    State VARCHAR(50) NOT NULL,
+    District VARCHAR(50) NOT NULL,
+    DateOfBirth DATE NOT NULL,
+    Language VARCHAR(20) NOT NULL
+);
